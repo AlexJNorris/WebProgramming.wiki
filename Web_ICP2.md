@@ -21,3 +21,12 @@
 ![](https://raw.githubusercontent.com/AlexJNorris/WebProgramming/main/Web_ICP2/Documentation/cssTask4.png)
 
 ![](https://raw.githubusercontent.com/AlexJNorris/WebProgramming/main/Web_ICP2/Documentation/cssTask5.png)
+
+## colorgrid css and html
+### CSS and HTML color grid from scratch creating separate classes for each instance of a color square.
+
+![](https://raw.githubusercontent.com/AlexJNorris/WebProgramming/main/Web_ICP2/Documentation/colorGrid1.png)
+
+![](https://raw.githubusercontent.com/AlexJNorris/WebProgramming/main/Web_ICP2/Documentation/colorGrid2.png)
+
+![](https://raw.githubusercontent.com/AlexJNorris/WebProgramming/main/Web_ICP2/Documentation/colorGrid3.png)
