@@ -4,18 +4,20 @@
 
 ![](https://raw.githubusercontent.com/AlexJNorris/WebProgramming/main/Web_ICP2/Documentation/indexPic.png)
 
-![](https://raw.githubusercontent.com/AlexJNorris/WebProgramming/main/Web_ICP2/Documentation/indexPic2.png)
+![](https://raw.githubusercontent.com/AlexJNorris/WebProgramming/main/Web_ICP2/Documentation/IndexPic2.png)
 
 ![](https://raw.githubusercontent.com/AlexJNorris/WebProgramming/main/Web_ICP2/Documentation/indexPic3.png)
 
 
-## Documentation Folder
-### Inside the documentation is the requested screenshots to prove my work.
-![](https://raw.githubusercontent.com/AlexJNorris/WebProgramming/main/Web_ICP1/Documentation/img.png)
-![](https://raw.githubusercontent.com/AlexJNorris/WebProgramming/main/Web_ICP1/Documentation/img_1.png)
-![](https://raw.githubusercontent.com/AlexJNorris/WebProgramming/main/Web_ICP1/Documentation/img_2.png)
-![](https://raw.githubusercontent.com/AlexJNorris/WebProgramming/main/Web_ICP1/Documentation/img_3.png)
-![](https://raw.githubusercontent.com/AlexJNorris/WebProgramming/main/Web_ICP1/Documentation/img_4.png)
-![](https://raw.githubusercontent.com/AlexJNorris/WebProgramming/main/Web_ICP1/Documentation/img_5.png)
-![](https://raw.githubusercontent.com/AlexJNorris/WebProgramming/main/Web_ICP1/Documentation/img_6.png)
-![](https://raw.githubusercontent.com/AlexJNorris/WebProgramming/main/Web_ICP1/Documentation/img_7.png)
+## google-homepage
+### Here is where I added the notifications bell, user icon and recently visited webpages widget into the pseudo-google homepage. I referred to googles landing page with inspect element to help figure out my own way to add the feature.
+
+![](https://raw.githubusercontent.com/AlexJNorris/WebProgramming/main/Web_ICP2/Documentation/cssTask1.png)
+
+![](https://raw.githubusercontent.com/AlexJNorris/WebProgramming/main/Web_ICP2/Documentation/cssTask2.png)
+
+![](https://raw.githubusercontent.com/AlexJNorris/WebProgramming/main/Web_ICP2/Documentation/cssTask3.png)
+
+![](https://raw.githubusercontent.com/AlexJNorris/WebProgramming/main/Web_ICP2/Documentation/cssTask4.png)
+
+![](https://raw.githubusercontent.com/AlexJNorris/WebProgramming/main/Web_ICP2/Documentation/cssTask5.png)
