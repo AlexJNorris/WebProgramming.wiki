@@ -10,8 +10,8 @@
 
 ![](https://raw.githubusercontent.com/AlexJNorris/WebProgramming/main/Web_ICP4/Documentation/IH4.png)
 
-## RWD task
-### For this task, I learned how to use the octokit JavaScript library to interface with the GitHub API, and made a search bar to be able to pull up any users name, username, profile picture and GitHub link.
+## GitHub User Finder
+### For this task, I learned how to use the octokit JavaScript library to interface with the GitHub API, and made a search bar to be able to pull up any user's name, username, profile picture and GitHub link.
 
 ![](https://raw.githubusercontent.com/AlexJNorris/WebProgramming/main/Web_ICP4/Documentation/GHU1.png)
 
